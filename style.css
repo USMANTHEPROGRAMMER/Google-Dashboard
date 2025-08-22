@@ -1,0 +1,13 @@
+@import "tailwindcss";
+.microphone{
+    margin-right: 53px;
+}
+.First{
+    border-radius: 10px;
+}
+.Font-Family{
+    font-family: "Open Sans", sans-serif;
+}
+input{
+    box-shadow: 0.5px 0.5px 10px 0.5px grey;
+}
